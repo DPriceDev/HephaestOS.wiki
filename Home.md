@@ -1,4 +1,4 @@
-# plan:
+# plan
 ## 1 Boot
 
 ### 1.1 bootloader
@@ -9,8 +9,32 @@ Grub loads the boot data and code starting at 0x1000000 and passes the bootloade
 ### 1.2 loader assembly
 The lower entry point loader is called and the stack is set up minus the virtual offset. 
 
-### 1. Paging
+### 1.3 Paging
 
-Firstly the
+### 1.4 jump to higher half kernel
 
-## Kernel
+### 1.5 setup gdt, idt and tss
+
+### 1.6 load kernel module
+
+### 1.7 jump to kernel and interface 
+
+## 2 Kernel
+### 2.1 setup physical memory manager
+
+### 2.2 setup process table
+
+### 2.* load root module
+
+### 2.* jump to user space root init
+
+## 3 user space
+
+### 3.* setup user virtual memory manager
+
+### 3.* setup user scheduler
+
+### 3.* create file system
+
+### 3.* create terminal process 
+
