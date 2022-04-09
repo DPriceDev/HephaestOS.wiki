@@ -22,6 +22,10 @@ The lower entry point loader is called and the stack is set up minus the virtual
 ## 2 Kernel
 ### 2.1 setup physical memory manager
 
+### 2.* setup capability table
+
+### 2.* initialize sys calls and shared libs
+
 ### 2.2 setup process table
 
 ### 2.* load root module
